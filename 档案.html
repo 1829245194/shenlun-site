@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>学习档案 · 粤申题库</title>
+<link rel="stylesheet" href="site-42ff528a2f824462.css">
+</head>
+<body class="app-page profile-page">
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="seal">粤</span><span>申题库<small>广东申论 · 每日精练</small></span></a>
+  <nav class="nav" aria-label="全站导航"><a class="navlink" href="index.html" data-nav="home">学习工作台</a><a class="navlink" href="题库.html" data-nav="library">往期题库</a><a class="navlink" href="训练.html" data-nav="drill">专项训练</a><a class="navlink active" href="档案.html" data-nav="me">学习档案</a></nav>
+</header>
+<main class="wrap" id="main">
+  <div class="page-head">
+    <p class="eyebrow">MY RECORD</p>
+    <h1>学习档案</h1>
+    <p class="lede">只记录你在本机的真实作答：开始时间、用时、字数、待检查标记与自查结果。换浏览器或清除站点数据后记录会消失。</p>
+  </div>
+  <section class="stat-row" id="meStats" aria-live="polite">
+    <div class="stat-card"><span class="sv" data-stat="exams">—</span><span class="sl">已交卷</span></div>
+    <div class="stat-card"><span class="sv" data-stat="papers">—</span><span class="sl">练习过的卷数</span></div>
+    <div class="stat-card"><span class="sv" data-stat="words">—</span><span class="sl">累计作答字数</span></div>
+    <div class="stat-card"><span class="sv" data-stat="minutes">—</span><span class="sl">累计用时</span></div>
+  </section>
+  <p class="hint" id="meEmpty">还没有作答记录。先去 <a href="index.html">学习工作台</a> 开一套模拟卷。</p>
+  <section class="me-sec">
+    <h2>题型分布</h2>
+    <div class="type-bars" id="meTypes"></div>
+  </section>
+  <section class="me-sec">
+    <h2>作答记录</h2>
+    <div class="record-list" id="meRecords"></div>
+  </section>
+  <section class="me-sec" id="backupSec">
+    <div class="sec-head"><h2>数据备份与恢复</h2><p class="sub-tip">只备份本应用的学习数据，不含其它浏览器数据</p></div>
+    <div class="backup-panel">
+      <div class="bp-actions">
+        <button type="button" class="btn-yes" id="btnExport">导出学习数据</button>
+        <label class="btn-ghost" for="fileImport">导入学习数据</label>
+        <input type="file" id="fileImport" accept="application/json,.json" hidden>
+        <button type="button" class="btn-ghost" id="btnInspect">查看本机备份内容</button>
+      </div>
+      <dl class="bp-summary" id="bpSummary" aria-live="polite">
+        <div><dt>作答</dt><dd data-bp="answers">—</dd></div>
+        <div><dt>考试状态</dt><dd data-bp="exams">—</dd></div>
+        <div><dt>历史记录</dt><dd data-bp="records">—</dd></div>
+        <div><dt>偏好</dt><dd data-bp="prefs">—</dd></div>
+        <div><dt>标记与批注</dt><dd data-bp="marks">—</dd></div>
+      </dl>
+      <p class="bp-note" id="bpNote" role="status" aria-live="polite"></p>
+      <details class="bp-help">
+        <summary>数据恢复说明</summary>
+        <ul>
+          <li>导出文件是本机学习数据的完整 JSON：作答、考试状态、历史记录、偏好、标记与批注。</li>
+          <li>导入默认使用「合并」：只补充本机缺失的数据；同一份数据两边都有且内容不同时，会列出来让你选择保留哪一边，不会静默覆盖。</li>
+          <li>「完整恢复」会用备份替换本机数据，执行前会再确认一次。</li>
+          <li>写入前会自动生成当前数据快照，可直接下载；写入失败会自动回滚。</li>
+          <li>备份只保存在你选择的文件里，不上传任何服务器。</li>
+        </ul>
+      </details>
+    </div>
+  </section>
+  <section class="me-sec">
+    <h2>数据说明</h2>
+    <ul class="me-notes">
+      <li>本页不含任何估算或模拟数据；没有记录时显示为空。</li>
+      <li>参考答案与批改来自试卷原文，个人作答不自动评分。</li>
+      <li>题库现有 139 卷，覆盖 2026-07-27 至 2026-12-01。</li>
+    </ul>
+  </section>
+</main>
+<footer class="foot">粤申题库 · 每日积累，落笔有据 · 仅供学习参考</footer>
+<script src="library.js"></script>
+<script src="app-4f5a9b19bae7352e.js"></script>
+</body>
+</html>
